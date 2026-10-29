@@ -3,6 +3,8 @@ import struct
 import math
 import os
 
+import utils.transport
+import utils.session
 def build_master_audio():
     sample_rate = 44100
     total_duration = 164.0  # 2m 44s (matches exactly our live walkthrough recording)
